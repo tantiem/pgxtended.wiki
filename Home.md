@@ -1,1 +1,1 @@
-Welcome to the pgEngine wiki!
+Welcome to the pgxtended wiki!
