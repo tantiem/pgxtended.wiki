@@ -5,7 +5,7 @@
   - Events need to be dealt with here, as they can be confusing. Pass them into each called script
   - As mentioned above, all scripts need to have caller functions common among them.
     - Possibly just swipe from Unity architecture here
-# Engine components
+# Wrapper components
 - Common objects
   - Camera
   - FX
